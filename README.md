@@ -1,76 +1,81 @@
 # Hi, I'm Srijan Dwivedi 👋
 
-### Python Developer | Web Application Builder
+### Python Developer | Full Stack Web Developer
 
-I build practical web applications that bring together Python, databases, interactive interfaces, and AI tools. I'm currently focused on improving my skills in software development, data structures, SQL, and full-stack applications.
+I build practical web applications combining Python, databases, modern interfaces, and AI. My projects focus on coding education, finance, business management, and interactive gaming.
 
-## 🌐 Live Projects
+## 🌐 Live Websites
 
-| Project | Description | Explore |
+| Project | Live Website | Source Code |
 |---|---|---|
-| 📚 Practice Lab | Coding exercises, SQL practice, and learning progress | [Live Demo](https://pasta-dental-deer.abasthan.app/) |
-| 🎮 GameBox Arcade | Browser games and interactive game guides | [Play Arcade](https://123srijan.github.io/) |
-| 🏢 NEXORA OS | Business workspace and SaaS management platform | [Source]((https://nexora-os-qqx5.onrender.com/)) |
-| 💰 Finance Coach | Personal finance tracking and AI-assisted budgeting | [Source](https://github.com/123srijan/finance-coach) |
+| 📚 Practice Lab | [Visit Website](https://pasta-dental-deer.abasthan.app/) | [GitHub](https://github.com/123srijan/practice-lab) |
+| 💰 Finance Coach | [Visit Website](https://finance-coach-seven.vercel.app/dashboard) | [GitHub](https://github.com/123srijan/finance-coach) |
+| 🏢 NEXORA OS | [Visit Website](https://nexora-os-qqx5.onrender.com/) | [GitHub](https://github.com/123srijan/nexora-os) |
+| 🎮 GameBox Arcade | [Play Games](https://123srijan.github.io/) | [GitHub](https://github.com/123srijan/123srijan.github.io) |
+
+---
 
 ## 🚀 Featured Projects
 
 ### 📚 Practice Lab
 
-A coding practice platform for students learning Python, algorithms, data structures, and SQL.
+A coding education platform for programming fundamentals, data structures, algorithms, and SQL.
 
 - 7 Python DSA exercises and 5 SQL challenges
 - 19 programming language learning tracks
 - Student accounts and personalized progress
 - Hints, reference solutions, bookmarks, and credits
-- Responsive learning dashboard
-- Local Coding Studio with runtime support
+- Interactive SQL practice
+- Local Coding Studio for running programs
 
-**Stack:** Python, Flask, SQLite, HTML, CSS, JavaScript
+**Stack:** Python · Flask · SQLite · HTML · CSS · JavaScript
 
-[🌐 Live Demo](https://pasta-dental-deer.abasthan.app/) · [📂 Repository](https://github.com/123srijan/practice-lab)
+[Live Demo](https://pasta-dental-deer.abasthan.app/) | [Source Code](https://github.com/123srijan/practice-lab)
 
-### 🎮 GameBox Arcade
+### 💰 Finance Coach
 
-A browser-based arcade featuring original game listings, mini-game variations, and an optional partner game catalogue.
+A personal finance dashboard for managing transactions and exploring AI-assisted budgeting.
 
-- 15 original game listings
-- 42 mini-game variations
-- Optional catalogue of 311 partner games
-- Game guides, FAQ, and policy pages
-- Automated site-quality checks with GitHub Actions
+- Income and expense tracking
+- Spending insights
+- Personalized financial dashboard
+- Account registration and login
+- AI-powered budgeting assistance
 
-**Stack:** HTML, CSS, JavaScript, GitHub Pages
+**Stack:** Python · FastAPI · SQLAlchemy · SQLite · HTML · CSS · JavaScript · Google Gemini
 
-[🌐 Play GameBox Arcade](https://123srijan.github.io/) · [📂 Repository](https://github.com/123srijan/123srijan.github.io)
+[Live Website](https://finance-coach-seven.vercel.app/dashboard) | [Source Code](https://github.com/123srijan/finance-coach)
 
 ### 🏢 NEXORA OS
 
-A SaaS business platform featuring public pages, account onboarding, and an authenticated customer workspace.
+A SaaS business management platform with account onboarding and a customer workspace.
 
-- Multi-organization support
+- Multi-organization workspaces
 - Role-based access control
 - Two-factor authentication
 - Six specialized AI agents
 - WebSocket and PWA support
 - Deployment configurations for Render and Oracle Cloud
 
-**Stack:** Python, FastAPI, PostgreSQL
+**Stack:** Python · FastAPI · PostgreSQL · WebSockets
 
-[📂 Explore NEXORA OS](https://github.com/123srijan/nexora-os)
+[Live Website](https://nexora-os-qqx5.onrender.com/) | [Source Code](https://github.com/123srijan/nexora-os)
 
-### 💰 Finance Coach
+### 🎮 GameBox Arcade
 
-A personal finance dashboard for tracking transactions, reviewing spending insights, and exploring AI-assisted budgeting.
+A browser-based arcade with original game listings, mini-games, and an optional partner game catalogue.
 
-- Transaction management
-- Spending summaries
-- Account sign-in
-- AI budgeting assistance
+- 15 original game listings
+- 42 mini-game variations
+- Optional catalogue of 311 partner games
+- Game guides and information pages
+- Automated site-quality checks
 
-**Stack:** Python, FastAPI, SQLAlchemy, SQLite, HTML, CSS, JavaScript, Google Gemini
+**Stack:** HTML · CSS · JavaScript · GitHub Pages · GitHub Actions
 
-[📂 Explore Finance Coach](https://github.com/123srijan/finance-coach)
+[Play Arcade](https://123srijan.github.io/) | [Source Code](https://github.com/123srijan/123srijan.github.io)
+
+---
 
 ## 🛠️ Skills & Technologies
 
@@ -80,24 +85,24 @@ A personal finance dashboard for tracking transactions, reviewing spending insig
 | Frontend | HTML, CSS, JavaScript |
 | Backend | Flask, FastAPI, SQLAlchemy |
 | Databases | SQLite, PostgreSQL |
-| Deployment | GitHub Pages, Render, Oracle Cloud |
-| Tools | Git, GitHub, Visual Studio Code |
 | AI Integration | Google Gemini |
+| Hosting | Vercel, Render, GitHub Pages, Abasthan |
+| Tools | Git, GitHub, VS Code |
 
 ## 📖 Currently Learning
 
 - Data structures and algorithms
 - Backend architecture
-- Database design and SQL
-- Full-stack web development
+- Database design
+- Full stack development
 - Practical AI integration
 
 ## 🎯 Development Priorities
 
-- Write clear and maintainable code
-- Build useful, accessible interfaces
-- Improve application reliability
-- Learn through continuous project development
+- Maintainable and readable code
+- Accessible and responsive interfaces
+- Reliable application behavior
+- Continuous learning through real projects
 
 ## 📫 Connect
 
