@@ -10,7 +10,7 @@ I build practical web applications that bring together Python, databases, intera
 |---|---|---|
 | 📚 Practice Lab | Coding exercises, SQL practice, and learning progress | [Live Demo](https://pasta-dental-deer.abasthan.app/) |
 | 🎮 GameBox Arcade | Browser games and interactive game guides | [Play Arcade](https://123srijan.github.io/) |
-| 🏢 NEXORA OS | Business workspace and SaaS management platform | [Source](https://github.com/123srijan/nexora-os) |
+| 🏢 NEXORA OS | Business workspace and SaaS management platform | [Source]((https://nexora-os-qqx5.onrender.com/)) |
 | 💰 Finance Coach | Personal finance tracking and AI-assisted budgeting | [Source](https://github.com/123srijan/finance-coach) |
 
 ## 🚀 Featured Projects
