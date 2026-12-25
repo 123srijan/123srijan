@@ -1,63 +1,108 @@
-# Hi, I'm Srijan 👋
+# Hi, I'm Srijan Dwivedi 👋
 
-### Python Developer | Building practical web applications
+### Python Developer | Web Application Builder
 
-I enjoy turning ideas into useful software. I’m strengthening my skills in Python, data structures, SQL, and application development by building and improving real projects.
+I build practical web applications that bring together Python, databases, interactive interfaces, and AI tools. I'm currently focused on improving my skills in software development, data structures, SQL, and full-stack applications.
 
-## Live websites
+## 🌐 Live Projects
 
-- [GameBox Arcade](https://123srijan.github.io/)
-- [Finance Coach](https://finance-coach-seven.vercel.app/dashboard)
-- [NEXORA OS](https://nexora-os-qqx5.onrender.com/)
+| Project | Description | Explore |
+|---|---|---|
+| 📚 Practice Lab | Coding exercises, SQL practice, and learning progress | [Live Demo](https://pasta-dental-deer.abasthan.app/) |
+| 🎮 GameBox Arcade | Browser games and interactive game guides | [Play Arcade](https://123srijan.github.io/) |
+| 🏢 NEXORA OS | Business workspace and SaaS management platform | [Source](https://github.com/123srijan/nexora-os) |
+| 💰 Finance Coach | Personal finance tracking and AI-assisted budgeting | [Source](https://github.com/123srijan/finance-coach) |
 
-## Featured projects
+## 🚀 Featured Projects
 
-### GameBox Arcade
+### 📚 Practice Lab
 
-[Play GameBox Arcade](https://123srijan.github.io/)
+A coding practice platform for students learning Python, algorithms, data structures, and SQL.
 
-A browser-game website published with GitHub Pages. Its library features 15 original game listings, 42 mini-game variations built on nine shared mechanics, and an optional catalogue of 311 partner games.
+- 7 Python DSA exercises and 5 SQL challenges
+- 19 programming language learning tracks
+- Student accounts and personalized progress
+- Hints, reference solutions, bookmarks, and credits
+- Responsive learning dashboard
+- Local Coding Studio with runtime support
 
-- Original games include Glyph Siege, Star Patrol, Prism Path, Snake Run, Bubble Burst, and Turbo Drift.
-- Tower Builder and Stack Panic share a stacking-game mechanic; they remain playable as separate titles.
-- Partner games load only when visitors choose **Load 311 partner games**. They are supplied by Playgama and other publishers, not presented as GameBox-owned games.
-- Includes game guides, mini-game listings, FAQ, contact, privacy, terms, and copyright pages.
-- Uses crawlable game guide pages and noindexed generic player pages.
-- GitHub Actions runs a site-quality audit on pushes and pull requests.
+**Stack:** Python, Flask, SQLite, HTML, CSS, JavaScript
 
-### NEXORA OS v6.0
+[🌐 Live Demo](https://pasta-dental-deer.abasthan.app/) · [📂 Repository](https://github.com/123srijan/practice-lab)
 
-[Open NEXORA OS](https://nexora-os-qqx5.onrender.com/)
+### 🎮 GameBox Arcade
 
-A SaaS business operating system with a public website, account and onboarding flows, and an authenticated customer workspace.
+A browser-based arcade featuring original game listings, mini-game variations, and an optional partner game catalogue.
 
-- FastAPI backend with PostgreSQL and versioned migrations
-- Multi-organization support and role-based access control
-- Two-factor authentication and six specialized AI agents
-- WebSockets and PWA support
+- 15 original game listings
+- 42 mini-game variations
+- Optional catalogue of 311 partner games
+- Game guides, FAQ, and policy pages
+- Automated site-quality checks with GitHub Actions
+
+**Stack:** HTML, CSS, JavaScript, GitHub Pages
+
+[🌐 Play GameBox Arcade](https://123srijan.github.io/) · [📂 Repository](https://github.com/123srijan/123srijan.github.io)
+
+### 🏢 NEXORA OS
+
+A SaaS business platform featuring public pages, account onboarding, and an authenticated customer workspace.
+
+- Multi-organization support
+- Role-based access control
+- Two-factor authentication
+- Six specialized AI agents
+- WebSocket and PWA support
 - Deployment configurations for Render and Oracle Cloud
 
-### Finance Coach
+**Stack:** Python, FastAPI, PostgreSQL
 
-[Open Finance Coach](https://finance-coach-seven.vercel.app/dashboard) · [GitHub repository](https://github.com/123srijan/finance-coach)
+[📂 Explore NEXORA OS](https://github.com/123srijan/nexora-os)
 
-A personal finance dashboard for recording transactions, reviewing spending insights, and exploring AI-assisted budgeting.
+### 💰 Finance Coach
 
-**Built with:** Python, FastAPI, SQLAlchemy, SQLite, HTML, CSS, JavaScript, and Google Gemini.
+A personal finance dashboard for tracking transactions, reviewing spending insights, and exploring AI-assisted budgeting.
 
-## Tools and technologies
+- Transaction management
+- Spending summaries
+- Account sign-in
+- AI budgeting assistance
 
-- **Languages:** Python, SQL, JavaScript, HTML, CSS
-- **Backend and data:** FastAPI, Flask, SQLAlchemy, SQLite, PostgreSQL
-- **Tools:** Git, GitHub, Visual Studio Code
-- **Currently learning:** Data structures and algorithms, secure web development, and practical AI integration
+**Stack:** Python, FastAPI, SQLAlchemy, SQLite, HTML, CSS, JavaScript, Google Gemini
 
-## What I value
+[📂 Explore Finance Coach](https://github.com/123srijan/finance-coach)
 
-- Clear, maintainable code
-- Useful features that solve real problems
-- Learning through building, reviewing, and improving
+## 🛠️ Skills & Technologies
 
-## Connect
+| Category | Technologies |
+|---|---|
+| Programming | Python, SQL, JavaScript |
+| Frontend | HTML, CSS, JavaScript |
+| Backend | Flask, FastAPI, SQLAlchemy |
+| Databases | SQLite, PostgreSQL |
+| Deployment | GitHub Pages, Render, Oracle Cloud |
+| Tools | Git, GitHub, Visual Studio Code |
+| AI Integration | Google Gemini |
 
-- [GitHub](https://github.com/123srijan)
+## 📖 Currently Learning
+
+- Data structures and algorithms
+- Backend architecture
+- Database design and SQL
+- Full-stack web development
+- Practical AI integration
+
+## 🎯 Development Priorities
+
+- Write clear and maintainable code
+- Build useful, accessible interfaces
+- Improve application reliability
+- Learn through continuous project development
+
+## 📫 Connect
+
+[GitHub Profile](https://github.com/123srijan)
+
+---
+
+**Thanks for visiting my profile!**
